@@ -1,0 +1,14 @@
+{
+  "name": "knip-v6-tsconfig-paths-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "knip": "knip --include files --tsConfig tsconfig.app.json --no-progress --reporter compact",
+    "knip:with-paths": "knip --include files --tsConfig tsconfig.app.json --config knip.with-paths.ts --no-progress --reporter compact",
+    "knip:use-tsconfig-files": "knip --include files --tsConfig tsconfig.app.json --use-tsconfig-files --no-progress --reporter compact"
+  },
+  "devDependencies": {
+    "knip": "6.16.1",
+    "typescript": "5.9.3"
+  }
+}
